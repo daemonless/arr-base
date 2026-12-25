@@ -16,9 +16,11 @@ LABEL org.opencontainers.image.title="arr-base" \
 
 # Install common .NET dependencies required by Servarr apps
 RUN pkg update && \
+    pkg upgrade -y && \
     pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite \
+      /etc/hosts.pkgnew /etc/resolv.conf.pkgnew
 
 # Create SQLite symlink for .NET interop and update linker cache
 RUN ln -sf libsqlite3.so /usr/local/lib/libe_sqlite3.so && ldconfig
