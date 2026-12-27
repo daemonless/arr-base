@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T14:21:41Z",
+  "generated": "2026-12-27T17:47:30Z",
   "image": "arr-base",
   "tags": {
     "15.1": {
       "app_version": "15.1",
       "arch": "amd64",
-      "generated": "2026-12-25T14:20:53Z",
+      "generated": "2026-12-27T17:46:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -407,7 +407,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -449,7 +449,7 @@
     "15.1-latest": {
       "app_version": "15.1",
       "arch": "amd64",
-      "generated": "2026-12-25T14:19:35Z",
+      "generated": "2026-12-27T17:44:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -845,14 +845,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -894,7 +894,7 @@
     "15.2": {
       "app_version": "15.2",
       "arch": "amd64",
-      "generated": "2026-12-25T14:20:09Z",
+      "generated": "2026-12-27T17:45:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1289,7 +1289,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1331,7 +1331,7 @@
     "15.2-latest": {
       "app_version": "15.2",
       "arch": "amd64",
-      "generated": "2026-12-25T14:20:34Z",
+      "generated": "2026-12-27T17:46:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1720,14 +1720,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
